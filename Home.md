@@ -8,3 +8,5 @@ https://api.ai/docs/reference/agent/query#response
 https://wardrobe-chooser.appspot.com
 - URL for web fulfilment
 
+Google Actions Project
+- https://console.actions.google.com/project/wardrobe-chooser/overview
